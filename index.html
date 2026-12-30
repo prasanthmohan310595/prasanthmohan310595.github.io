@@ -3,45 +3,486 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#090b12">
-<meta name="description" content="Prasanth Mohan — Lead SDET focused on Salesforce CPQ automation, AI agents, RAG engineering and quality platforms.">
-<title>Prasanth Mohan | Lead SDET · AI & Automation</title>
-<style>
-:root{--bg:#090b12;--panel:#111521;--text:#f2f5fb;--muted:#a0aabd;--line:rgba(255,255,255,.10);--accent:#a78bfa;--green:#6ee7b7;--max:1120px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,rgba(91,75,170,.18),transparent 34%),radial-gradient(ellipse at 0% 35%,rgba(37,99,235,.10),transparent 30%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
-a{color:inherit;text-decoration:none}a:hover{color:#c4b5fd}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-header{position:sticky;top:0;z-index:10;background:rgba(9,11,18,.88);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;font-size:19px}.brand span{color:var(--accent)}.navlinks{display:flex;gap:26px;color:var(--muted);font-size:13px}.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);border-radius:10px;padding:8px 11px}
-.hero{padding:108px 0 88px;display:grid;grid-template-columns:1.35fr .65fr;gap:55px;align-items:center}.eyebrow{display:inline-flex;align-items:center;gap:9px;color:#c4b5fd;background:rgba(167,139,250,.10);border:1px solid rgba(167,139,250,.24);border-radius:99px;padding:7px 13px;font-size:12px;font-weight:700}.dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 14px var(--green)}
-h1{font-size:clamp(48px,7vw,78px);line-height:1.02;letter-spacing:-.065em;margin:25px 0 18px}h1 .gradient{background:linear-gradient(100deg,#c4b5fd 8%,#93c5fd 70%,#6ee7b7);-webkit-background-clip:text;background-clip:text;color:transparent}.lead{font-size:18px;color:#b8c2d3;max-width:690px;line-height:1.75}
-.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border-radius:12px;padding:12px 17px;font-size:14px;font-weight:750;border:1px solid var(--line);transition:.2s}.btn.primary{background:linear-gradient(110deg,#8b5cf6,#4f8ff7);border:0;color:white;box-shadow:0 12px 35px rgba(99,102,241,.22)}
-.profile-card{background:linear-gradient(145deg,rgba(167,139,250,.17),rgba(96,165,250,.07));border:1px solid rgba(196,181,253,.23);border-radius:28px;padding:27px}.avatar{width:116px;height:116px;border-radius:28px;border:1px solid rgba(255,255,255,.22);object-fit:cover}.profile-card h2{font-size:21px;margin:18px 0 2px}.profile-card p{color:var(--muted);font-size:13px;margin:0}.mini-line{height:1px;background:var(--line);margin:20px 0}.meta{display:flex;justify-content:space-between;gap:10px;font-size:12px;color:var(--muted);margin:9px 0}.meta strong{color:var(--text)}
-section{padding:76px 0;border-top:1px solid var(--line)}.section-kicker{color:#a78bfa;text-transform:uppercase;letter-spacing:.16em;font-size:11px;font-weight:800}h2.section-title{font-size:clamp(30px,4vw,43px);letter-spacing:-.05em;line-height:1.15;margin:9px 0 13px}.section-intro{color:var(--muted);max-width:700px;margin:0 0 34px}
-.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.card{background:linear-gradient(145deg,rgba(255,255,255,.045),rgba(255,255,255,.018));border:1px solid var(--line);border-radius:18px;padding:23px}.card h3{font-size:17px;margin:0 0 9px}.card p{font-size:14px;color:var(--muted);margin:0}.taglist{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}.tag{font-size:11px;color:#cbd5e1;border:1px solid rgba(255,255,255,.11);background:rgba(255,255,255,.035);border-radius:7px;padding:5px 9px}
-.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.skill{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:18px}.skill h3{font-size:14px;margin:0 0 10px;color:#d8ccff}.skill p{font-size:13px;color:var(--muted);margin:0;line-height:1.8}
-.timeline{position:relative;margin-top:32px}.timeline:before{content:"";position:absolute;left:8px;top:8px;bottom:10px;width:1px;background:linear-gradient(var(--accent),rgba(96,165,250,.12))}.role{position:relative;padding:0 0 32px 36px}.role:before{content:"";position:absolute;left:2px;top:8px;width:13px;height:13px;border-radius:50%;background:#a78bfa;border:3px solid var(--bg)}.role-head{display:flex;justify-content:space-between;gap:18px}.role h3{font-size:18px;margin:0}.company{color:#c4b5fd;font-size:14px;font-weight:650}.date{color:var(--muted);font-size:12px;white-space:nowrap;padding-top:5px}.role ul{color:var(--muted);font-size:14px;padding-left:18px;margin:12px 0 0}.role li{padding:3px 0}
-.education{display:flex;justify-content:space-between;gap:20px;align-items:center}.education strong{display:block}.education span{font-size:13px;color:var(--muted)}.contact{background:linear-gradient(130deg,rgba(139,92,246,.15),rgba(59,130,246,.08));border:1px solid rgba(167,139,250,.22);border-radius:22px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:24px}.contact h2{font-size:30px;margin:0 0 7px}.contact p{color:var(--muted);margin:0;font-size:14px}footer{padding:28px 0;color:#7f8ba0;font-size:12px}.footer-inner{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
-@media(max-width:800px){.hero{grid-template-columns:1fr;padding:76px 0 62px;gap:34px}.profile-card{max-width:460px}.skill-grid{grid-template-columns:repeat(2,1fr)}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#0d111b;padding:18px 22px 24px;border-bottom:1px solid var(--line);flex-direction:column;gap:14px}.navlinks.open{display:flex}.menu{display:block}}
-@media(max-width:560px){.wrap{width:min(100% - 30px,var(--max))}.grid,.skill-grid{grid-template-columns:1fr}.role-head{display:block}.date{display:block}.contact{display:block;padding:25px}.contact .btn{margin-top:20px}.hero{padding-top:62px}section{padding:58px 0}}
-</style>
+<meta name="theme-color" content="#07090f">
+<title>Prasanth Mohan | Lead SDET · Test Automation & AI Agents</title>
+<meta name="description" content="Prasanth Mohan — Lead SDET with 10 years in test automation. Builds Playwright frameworks from scratch, RAG and MCP-powered AI agents for QA teams, and reliable delivery pipelines.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Prasanth Mohan — Lead SDET · Test Automation & AI Agents">
+<meta property="og:description" content="Playwright frameworks from scratch, AI agents grounded with RAG and MCP, and the quality record to back it up.">
+<meta property="og:url" content="https://prasanthmohan310595.github.io/">
+<meta property="og:image" content="https://prasanthmohan310595.github.io/profile.webp">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2307090f'/%3E%3Ctext x='10' y='42' font-family='monospace' font-size='28' font-weight='700' fill='%236ee7b7'%3E%3E%3C/text%3E%3Crect x='34' y='36' width='18' height='6' rx='2' fill='%23a78bfa'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Prasanth Mohan","jobTitle":"Lead SDET","url":"https://prasanthmohan310595.github.io/","image":"https://prasanthmohan310595.github.io/profile.webp","email":"mailto:prasanthmohan310595@gmail.com","address":{"@type":"PostalAddress","addressRegion":"Tamil Nadu","addressCountry":"IN"},"sameAs":["https://github.com/prasanthmohan310595","https://www.linkedin.com/in/prasanth-mohan-080556115/"],"knowsAbout":["Test automation","Playwright","Salesforce CPQ","Retrieval-Augmented Generation","Model Context Protocol","AI agents","GCP"]}
+</script>
 </head>
 <body>
-<header><div class="wrap nav"><a class="brand" href="#home">PM<span>.</span></a><nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav><button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">Menu</button></div></header>
-<main>
-<div class="wrap hero" id="home"><div><div class="eyebrow"><span class="dot"></span> LEAD SDET · AI & AUTOMATION</div><h1>Engineering quality.<br><span class="gradient">Building what’s next.</span></h1><p class="lead">I’m Prasanth Mohan — a quality engineering professional focused on Salesforce CPQ automation, AI agents and RAG systems. I build automation platforms, practical AI tooling and reliable engineering workflows.</p><div class="hero-actions"><a class="btn primary" href="#work">Explore selected work ↗</a><a class="btn" href="PM_CV.pdf" download>Download resume ↓</a><a class="btn" href="mailto:prasanthmohan310595@gmail.com">Get in touch</a></div></div><aside class="profile-card"><img class="avatar" src="profile.webp" alt="Portrait of Prasanth Mohan"><h2>Prasanth Mohan</h2><p>Lead SDET · Salesforce CPQ · AI Agents & RAG</p><div class="mini-line"></div><div class="meta"><span>Experience</span><strong>10 years</strong></div><div class="meta"><span>Location</span><strong>Tamil Nadu, India</strong></div><div class="meta"><span>Current role</span><strong>ValueLabs</strong></div><div class="mini-line"></div><div class="taglist"><span class="tag">Playwright</span><span class="tag">LangChain</span><span class="tag">TypeScript</span><span class="tag">GCP</span></div></aside></div>
-<section id="about"><div class="wrap"><div class="section-kicker">01 / About</div><h2 class="section-title">Quality engineering meets applied AI.</h2><p class="section-intro">I bring together test automation, software development and AI engineering. My work spans building Playwright and API automation frameworks, developing in-house RAG agents, connecting agents to internal systems through MCP servers, and supporting services and cloud infrastructure.</p><div class="grid"><article class="card"><h3>Automation architecture</h3><p>Designing automation frameworks from the ground up, with reusable utilities, mocked dependencies and CI/CD integration.</p></article><article class="card"><h3>AI agents & RAG</h3><p>Building grounded retrieval workflows over engineering knowledge, with vector search, LLMs and tool-calling integrations.</p></article></div></div></section>
-<section id="expertise"><div class="wrap"><div class="section-kicker">02 / Expertise</div><h2 class="section-title">Tools I work with.</h2><p class="section-intro">A cross-functional toolkit spanning AI engineering, quality platforms, application development and cloud infrastructure.</p><div class="skill-grid"><article class="skill"><h3>AI & Agent Engineering</h3><p>RAG · LangChain · Pinecone · Embeddings · MCP servers · Tool-calling · Prompt & context engineering · LLM evaluation</p></article><article class="skill"><h3>AI Models & Tools</h3><p>Claude · OpenAI GPT · Google Gemini · Claude Code · GitHub Copilot</p></article><article class="skill"><h3>Test Automation</h3><p>Playwright · Selenium · Cypress · Serenity BDD · Cucumber · TestNG · JUnit · REST Assured</p></article><article class="skill"><h3>Salesforce</h3><p>Salesforce CPQ automation · Product configuration · Pricing · Quoting · Approvals</p></article><article class="skill"><h3>Languages & Development</h3><p>TypeScript · JavaScript · Java · Python · SQL · PowerShell · MEAN stack · REST APIs</p></article><article class="skill"><h3>Cloud & DevOps</h3><p>GCP · GKE · Pub/Sub · Cloud Storage · Cloud Build · Azure AKS · Kubernetes · Docker · Helm · Jenkins · GitLab CI</p></article></div></div></section>
-<section id="work"><div class="wrap"><div class="section-kicker">03 / Selected work</div><h2 class="section-title">Engineering contributions.</h2><p class="section-intro">A selection of initiatives described in my professional experience. These are presented as work contributions; repository links are added only where a public project is available.</p><div class="grid"><article class="card"><h3>In-house RAG agents</h3><p>Built LangChain-based RAG agents using Pinecone, OpenAI embeddings, and Claude and Gemini generation models. The system supports grounded answers over test assets, framework documentation and defect history.</p><div class="taglist"><span class="tag">LangChain</span><span class="tag">Pinecone</span><span class="tag">OpenAI embeddings</span><span class="tag">Claude</span><span class="tag">Gemini</span></div></article><article class="card"><h3>MCP-enabled engineering tools</h3><p>Exposed internal systems to AI agents through MCP servers and custom tool-calling, allowing agents to read repositories and retrieve test results directly.</p><div class="taglist"><span class="tag">MCP</span><span class="tag">AI agents</span><span class="tag">Tool-calling</span></div></article><article class="card"><h3>Salesforce CPQ Playwright framework</h3><p>Designed and built a Playwright UI automation framework from scratch for Salesforce CPQ workflows spanning product configuration, pricing, quoting and approvals.</p><div class="taglist"><span class="tag">Salesforce CPQ</span><span class="tag">Playwright</span><span class="tag">TypeScript</span></div></article><article class="card"><h3>Mocked UI & API test platforms</h3><p>Built and maintained in-house Playwright and API test frameworks for interrelated UI services and APIs, using @ng-apimock to isolate downstream dependencies.</p><div class="taglist"><span class="tag">Playwright</span><span class="tag">API testing</span><span class="tag">@ng-apimock</span></div></article><article class="card"><h3>Cloud infrastructure & services</h3><p>Built internal MEAN-stack services, PowerShell-driven alerting web servers and data-streaming services over Google Cloud Storage, supported by GKE and Pub/Sub infrastructure.</p><div class="taglist"><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">GCP</span><span class="tag">GKE</span><span class="tag">Pub/Sub</span></div></article><article class="card"><h3>Self-healing & security testing POCs</h3><p>Explored Healenium self-healing WebDrivers and integrated OWASP ZAP scans alongside Selenium test execution to bring security checks into the pipeline.</p><div class="taglist"><span class="tag">Healenium</span><span class="tag">Selenium</span><span class="tag">OWASP ZAP</span></div></article></div></div></section>
-<section id="experience"><div class="wrap"><div class="section-kicker">04 / Career</div><h2 class="section-title">Experience built across teams and domains.</h2><div class="timeline">
-<article class="role"><div class="role-head"><div><h3>Lead SDET</h3><div class="company">ValueLabs · Hyderabad, India</div></div><div class="date">Oct 2022 – Present</div></div><ul><li>Build in-house RAG agents and AI tooling for fellow SDETs and automation testers.</li><li>Lead Salesforce CPQ automation across product configuration, pricing, quoting and approvals.</li><li>Build and maintain Playwright UI and mocked API test frameworks.</li><li>Contribute part-time as an SDE, developing MEAN-stack services, alerting systems and GCP infrastructure.</li></ul></article>
-<article class="role"><div class="role-head"><div><h3>Quality Engineer 3</h3><div class="company">Walmart Global Tech India · Bangalore, India</div></div><div class="date">May 2022 – Sep 2022</div></div><ul><li>Worked on the Endgame end-to-end suite for the inbound side of Walmart Fulfilment Centres.</li><li>Maintained Serenity BDD and Cucumber automation, daily E2E pipelines and sprint-level test coverage.</li></ul></article>
-<article class="role"><div class="role-head"><div><h3>Software Engineer in QA</h3><div class="company">MatrixCare · Chennai, India</div></div><div class="date">Sep 2019 – May 2022</div></div><ul><li>Served as automation SPOC for the India team on the Senior Living product.</li><li>Built a Java, Selenium, Cucumber and TestNG BDD framework and integrated REST Assured.</li><li>Set up Zalenium on Azure Kubernetes Service using Helm and Docker; received two Spot Awards.</li></ul></article>
-<article class="role"><div class="role-head"><div><h3>Test Engineer</h3><div class="company">BNP Paribas ISPL · Chennai, India</div></div><div class="date">Feb 2019 – Sep 2019</div></div><ul><li>Automation SPOC for an eight-person team on an internal ticket management system.</li><li>Developed regression and health-check automation using Java, Selenium and TestNG.</li></ul></article>
-<article class="role"><div class="role-head"><div><h3>Programmer Analyst in Test</h3><div class="company">Cognizant Technology Solutions · Chennai, India</div></div><div class="date">Jun 2016 – Feb 2019</div></div><ul><li>Started in test automation on an insurance underwriting application.</li><li>Built regression and in-sprint automation using Java, Selenium, TestNG, JUnit and Cucumber.</li><li>Received the Appreciation Award of Excellence in 2018 and Pillar of the Month for November 2018.</li></ul></article>
-</div></div></section>
-<section id="education"><div class="wrap"><div class="section-kicker">05 / Education</div><h2 class="section-title">Education & certification.</h2><div class="card education"><div><strong>B.E. Electrical Engineering</strong><span>MEPCO Schlenk Engineering College, Sivakasi</span></div><span>2016</span></div><p class="section-intro" style="margin-top:14px">VSkills Certified Selenium Automation Professional · ATCT, Apollo Computer Education</p></div></section>
-<section id="contact"><div class="wrap"><div class="contact"><div><div class="section-kicker">06 / Contact</div><h2>Let’s build something meaningful.</h2><p>For opportunities and conversations around quality engineering, automation platforms and applied AI.</p></div><div class="hero-actions"><a class="btn primary" href="PM_CV.pdf" download>Download resume ↓</a><a class="btn" href="mailto:prasanthmohan310595@gmail.com">Email me ↗</a><a class="btn" href="https://www.linkedin.com/in/prasanth-mohan-080556115/" target="_blank" rel="noopener">LinkedIn ↗</a><a class="btn" href="https://github.com/prasanthmohan310595" target="_blank" rel="noopener">GitHub ↗</a></div></div></div></section>
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home" aria-label="Prasanth Mohan — home"><span class="prompt">~/</span>prasanth<span class="cursor" aria-hidden="true"></span></a>
+    <nav class="navlinks" id="navlinks" aria-label="Main navigation">
+      <a href="#impact">Impact</a>
+      <a href="#ai">AI agents</a>
+      <a href="#cases">Case studies</a>
+      <a href="#projects">Projects</a>
+      <a href="#career">Career</a>
+      <a href="#services">Work with me</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false" aria-controls="navlinks">Menu</button>
+  </div>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<div class="wrap hero" id="home">
+  <div>
+    <div class="eyebrow"><img src="profile.webp" alt="" width="26" height="26"><span class="dot" aria-hidden="true"></span> LEAD SDET · OPEN TO OPPORTUNITIES &amp; PROJECTS</div>
+    <h1>I build the systems<br>that make shipping <span class="gradient">feel safe.</span></h1>
+    <p class="lead">I’m <strong>Prasanth Mohan</strong> — a Lead SDET with ten years in test automation. I design <strong>Playwright frameworks from scratch</strong>, build <strong>AI agents</strong> grounded with RAG and MCP that my QA team runs every day, and keep production quiet with monitoring and support processes that actually hold.</p>
+    <div class="hero-actions">
+      <a class="btn primary" href="#ai">See the AI agents ↓</a>
+      <a class="btn" href="#cases">Read case studies</a>
+      <a class="btn" href="PM_CV.pdf" download>Resume ↓</a>
+    </div>
+    <div class="hero-pills">
+      <span>📍 <b>Tamil Nadu, India</b></span>
+      <span>⏱ <b>10 yrs</b> in automation</span>
+      <span>🧪 <b>0</b> leaked P1–P3 defects</span>
+    </div>
+  </div>
+
+  <div class="terminal" role="img" aria-label="Animated terminal showing an example day: running a Playwright CPQ suite and a read-only AI bug-coverage agent">
+    <div class="term-bar"><i></i><i></i><i></i><span>prasanth@quality-lab: ~/work</span><button class="term-replay" id="termReplay" type="button" aria-label="Replay terminal animation">↻ replay</button></div>
+    <div class="term-body" id="term" aria-hidden="true"><span class="ln"><span class="t-prompt">❯</span> <span class="t-cmd">whoami</span></span><span class="ln t-info">lead-sdet · playwright · ai-agents · gcp</span><span class="ln"><span class="t-prompt">❯</span> <span class="t-cmd">npx playwright test --grep @cpq</span></span><span class="ln"><span class="t-ok">✓</span> configure bundle → price → quote → approve</span><span class="ln"><span class="t-ok">✓</span> GB · ES · IE  ·  desktop · tablet · mobile</span><span class="ln"><span class="t-prompt">❯</span> <span class="t-cmd">agent run sdet-bug-coverage --read-only</span></span><span class="ln"><span class="t-ok">✓</span> report.md + coverage.patch ready for review</span></div>
+  </div>
+</div>
+
+<!-- IMPACT -->
+<section id="impact">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="kicker">01 · impact</div>
+        <h2 class="title">Outcomes, not just tools.</h2>
+        <p class="intro">A resume lists technologies. These are the results they produced — taken from my current and recent work.</p>
+      </div>
+    </div>
+    <div class="impact reveal">
+      <div class="stat"><div class="num"><span data-count="88">88</span><small>%</small></div><div class="lbl">Faster service runtime</div><p>Legacy invoice notifier rebuilt with AI agents: 3&nbsp;hours → 20&nbsp;minutes, memory leaks gone.</p></div>
+      <div class="stat"><div class="num"><span data-count="500">500</span><small>+</small></div><div class="lbl">Production issues resolved</div><p>Owned L2 support for three markets, from zero process, ~8&nbsp;h average resolution.</p></div>
+      <div class="stat"><div class="num"><span data-count="100">100</span><small>%</small></div><div class="lbl">SLA adherence</div><p>Held through Hypercare with zero leaked or escalated issues.</p></div>
+      <div class="stat"><div class="num"><span data-count="0">0</span></div><div class="lbl">Leaked P1 / P2 / P3 defects</div><p>Regression, smoke and E2E suites reviewed and tracked in Xray, no obsolete tests.</p></div>
+      <div class="stat"><div class="num"><span data-count="10">10</span><small>+</small></div><div class="lbl">Reusable AI agents</div><p>Planning, authoring, reviewing, coverage and release reporting — used by fellow SDETs.</p></div>
+      <div class="stat"><div class="num"><span data-count="3">3</span></div><div class="lbl">AI tools, one spec</div><p>Every agent generated for Claude Code, GitHub Copilot and Gemini from a shared spec.</p></div>
+      <div class="stat"><div class="num"><span data-count="4">4</span></div><div class="lbl">Proactive monitors</div><p>Slack, PowerShell and email alerts that catch billing and file failures before users do.</p></div>
+      <div class="stat"><div class="num"><span data-count="2">2</span><small>×</small></div><div class="lbl">Spot Awards</div><p>Including one for “a better shift-left for a faster delivery”.</p></div>
+    </div>
+    <div class="pillars">
+      <article class="card pillar reveal"><div class="ico">⌘</div><h3>Automation architecture</h3><p>Frameworks built from an empty repo: Playwright + TypeScript, API-first setup, mocked dependencies, multi-market and multi-viewport coverage, wired into CI/CD.</p></article>
+      <article class="card pillar reveal"><div class="ico">✦</div><h3>Applied AI for QA</h3><p>RAG over live environment data, MCP servers and tool-calling into Jira, GitHub and Notion, and a library of agents that plan, write, review and report on tests.</p></article>
+      <article class="card pillar reveal"><div class="ico">◎</div><h3>Production &amp; platform</h3><p>Part-time SDE: MEAN-stack services, GCP infrastructure on GKE and Pub/Sub, Slack alerting, and the L2 support process that keeps SLAs at 100%.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- AI LAB -->
+<section id="ai">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="kicker">02 · ai agents</div>
+        <h2 class="title">How my AI agents actually work.</h2>
+        <p class="intro">Not “I use ChatGPT”. These are the pipelines behind the agents I built and maintain for my QA team. Pick one to step through it.</p>
+      </div>
+      <p class="note"><span aria-hidden="true">🔒</span><span>Architecture and outcomes only. Internal code, data and system names stay private.</span></p>
+    </div>
+
+    <div class="lab reveal">
+      <div class="tabs" role="tablist" aria-label="AI agent walkthroughs">
+        <button class="tab" role="tab" id="tab-rag" aria-controls="p-rag" aria-selected="true">rag-context-layer</button>
+        <button class="tab" role="tab" id="tab-bug" aria-controls="p-bug" aria-selected="false" tabindex="-1">sdet-bug-coverage</button>
+        <button class="tab" role="tab" id="tab-rel" aria-controls="p-rel" aria-selected="false" tabindex="-1">release-bulletin</button>
+        <button class="tab" role="tab" id="tab-lib" aria-controls="p-lib" aria-selected="false" tabindex="-1">agent-library</button>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-rag" aria-labelledby="tab-rag">
+        <div class="panel-grid">
+          <div>
+            <h3>RAG context layer for Salesforce work</h3>
+            <p class="desc">AI sessions used to start by reloading org and sandbox data from scratch — slow, expensive and often stale. I built a retrieval layer so agents ask for exactly the slice they need.</p>
+            <div class="flow">
+              <div class="node"><div class="n">01</div><div><b>Index the environments</b><span>Salesforce org and sandbox data is pre-indexed and kept refreshed.</span></div></div>
+              <div class="node"><div class="n">02</div><div><b>Embed &amp; store</b><span><code>text-embedding-ada-002</code> vectors stored in <code>Pinecone</code>.</span></div></div>
+              <div class="node"><div class="n">03</div><div><b>Retrieve the relevant slice</b><span>LangChain retrieval with chunking and grounding — only what the task needs.</span></div></div>
+              <div class="node"><div class="n">04</div><div><b>Generate with the right model</b><span>Claude or Gemini answers, chosen per task by measured reasoning-vs-cost.</span></div></div>
+              <div class="node"><div class="n">05</div><div><b>Serve the salesforce-helper agent</b><span>Every session starts from the latest org state, not a stale snapshot.</span></div></div>
+            </div>
+          </div>
+          <aside class="side">
+            <h4>Why it matters</h4>
+            <ul class="guard">
+              <li>No token burn reloading the same data every session</li>
+              <li>Answers grounded in the current org, not memory</li>
+              <li>Model choice backed by side-by-side evaluation on our own tasks</li>
+            </ul>
+            <h4>Stack</h4>
+            <div class="taglist"><span class="tag">LangChain</span><span class="tag">Pinecone</span><span class="tag">OpenAI embeddings</span><span class="tag">Claude</span><span class="tag">Gemini</span></div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-bug" aria-labelledby="tab-bug" hidden>
+        <div class="panel-grid">
+          <div>
+            <h3>“Would our suite catch this bug again?”</h3>
+            <p class="desc">An agent that audits regression coverage against real bugs — and proposes the missing tests as a patch, written to the team’s standards.</p>
+            <div class="flow">
+              <div class="node"><div class="n">01</div><div><b>Plain-English prompt → JQL</b><span>“Bugs in the platform project from last quarter” becomes a Jira query.</span></div></div>
+              <div class="node"><div class="n">02</div><div><b>Read bugs via Jira</b><span>Pulls the matching issues and their details — read-only.</span></div></div>
+              <div class="node"><div class="n">03</div><div><b>Read the suite via GitHub MCP</b><span>Finds the matching area of the Playwright / TypeScript suite.</span></div></div>
+              <div class="node"><div class="n">04</div><div><b>Decide per bug</b><span>Would an existing test catch a recurrence? Covered, weak, or missing.</span></div></div>
+              <div class="node"><div class="n">05</div><div><b>Report + patch</b><span>Coverage report and a <code>git apply</code>-able patch that adds or strengthens tests.</span></div></div>
+            </div>
+          </div>
+          <aside class="side">
+            <h4>Guardrails</h4>
+            <ul class="guard">
+              <li>Strictly read-only against Jira and GitHub</li>
+              <li>Never pushes — humans review and apply the patch</li>
+              <li>Tests follow the team’s written test standards</li>
+            </ul>
+            <h4>Stack</h4>
+            <div class="taglist"><span class="tag">MCP</span><span class="tag">GitHub MCP server</span><span class="tag">Jira</span><span class="tag">Playwright</span><span class="tag">TypeScript</span></div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-rel" aria-labelledby="tab-rel" hidden>
+        <div class="panel-grid">
+          <div>
+            <h3>The weekly release bulletin, drafted for you</h3>
+            <p class="desc">Turns the week’s release tickets and their test evidence into a stakeholder-friendly bulletin.</p>
+            <div class="flow">
+              <div class="node"><div class="n">01</div><div><b>Collect release tickets</b><span>Jira tickets with sub-tickets, comments and attachments.</span></div></div>
+              <div class="node"><div class="n">02</div><div><b>Match test evidence</b><span>Reads the matching evidence pages in Notion through the Notion MCP server.</span></div></div>
+              <div class="node"><div class="n">03</div><div><b>Extract key frames</b><span>A sandboxed headless-Playwright script pulls screenshots from evidence videos.</span></div></div>
+              <div class="node"><div class="n">04</div><div><b>Draft the bulletin</b><span>Plain, stakeholder-friendly wording grouped by change.</span></div></div>
+              <div class="node"><div class="n">05</div><div><b>Publish on request</b><span>Written as a Notion sub-page only when explicitly asked.</span></div></div>
+            </div>
+          </div>
+          <aside class="side">
+            <h4>Guardrails</h4>
+            <ul class="guard">
+              <li>Notion access via OAuth, not long-lived API tokens</li>
+              <li>Video processing runs in a sandbox</li>
+              <li>Writes nothing unless asked</li>
+            </ul>
+            <h4>Stack</h4>
+            <div class="taglist"><span class="tag">Notion MCP</span><span class="tag">Jira</span><span class="tag">Playwright</span><span class="tag">OAuth</span></div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="panel" role="tabpanel" id="p-lib" aria-labelledby="tab-lib" hidden>
+        <h3>A reusable agent library for the whole QA team</h3>
+        <p class="desc">Fellow SDETs and automation testers run these inside their own workflow. Each agent is written once and generated for every AI tool the team uses, so behaviour is identical everywhere.</p>
+        <div class="agents">
+          <div class="agent"><b>sdet-planner</b><span>Turns a story into a test plan.</span></div>
+          <div class="agent"><b>sdet-author</b><span>Writes tests to team standards.</span></div>
+          <div class="agent"><b>sdet-explorer</b><span>Explores the app to map flows.</span></div>
+          <div class="agent"><b>sdet-reviewer</b><span>Reviews test code before PR.</span></div>
+          <div class="agent"><b>sdet-runner</b><span>Runs and triages suites.</span></div>
+          <div class="agent"><b>feature-test-planner</b><span>Feature-level coverage planning.</span></div>
+          <div class="agent"><b>salesforce-helper</b><span>Org context via the RAG layer.</span></div>
+          <div class="agent"><b>salesforce-planner</b><span>Plans Salesforce changes.</span></div>
+          <div class="agent"><b>salesforce-developer</b><span>Assists Salesforce implementation.</span></div>
+          <div class="agent"><b>sdet-bug-coverage</b><span>Bug → coverage report + patch.</span></div>
+          <div class="agent"><b>release-bulletin</b><span>Jira + Notion → weekly bulletin.</span></div>
+        </div>
+        <div class="targets"><span class="spec">shared-spec.md</span><span class="arrow">──▶</span><span class="tag">Claude Code</span><span class="tag">GitHub Copilot</span><span class="tag">Gemini</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CASE STUDIES -->
+<section id="cases">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="kicker">03 · case studies</div>
+        <h2 class="title">Problems I was handed, and what I did.</h2>
+        <p class="intro">Selected work from enterprise engagements, written as challenge → approach → outcome.</p>
+      </div>
+      <p class="note"><span aria-hidden="true">🔒</span><span>Client, service and system names are generalised to protect confidentiality.</span></p>
+    </div>
+    <div class="cases">
+      <article class="card case reveal">
+        <div class="case-top"><div><div class="area">Salesforce · Playwright</div><h3>CPQ automation, from an empty repo</h3></div><div class="metric"><b>3×3</b><span>markets × viewports</span></div></div>
+        <dl class="cao">
+          <div><dt>Challenge</dt><dd>The business moved onto Salesforce CPQ with no UI automation for configuration, pricing, quoting or approvals.</dd></div>
+          <div><dt>Approach</dt><dd>Designed the Playwright + TypeScript framework from scratch, then led the shift to API-first setup through Playwright’s API context instead of the UI.</dd></div>
+          <div><dt>Outcome</dt><dd>One of the key Lead SDETs for the whole CPQ journey; functional and E2E coverage across three markets on desktop, tablet and mobile, with fewer flaky tests.</dd></div>
+        </dl>
+        <div class="taglist"><span class="tag">Playwright</span><span class="tag">TypeScript</span><span class="tag">Salesforce CPQ</span><span class="tag">API-first</span></div>
+      </article>
+
+      <article class="card case reveal">
+        <div class="case-top"><div><div class="area">AI · Modernisation</div><h3>A 3-hour job that now takes 20 minutes</h3></div><div class="metric"><b>−88%</b><span>runtime</span></div></div>
+        <dl class="cao">
+          <div><dt>Challenge</dt><dd>A dockerised shell-based invoice notifier was slow, leaking memory, costly on GCP — and then broke when a third party changed its FTP upload flow.</dd></div>
+          <div><dt>Approach</dt><dd>Used AI agents to refactor it into a Python cronjob on GCP.</dd></div>
+          <div><dt>Outcome</dt><dd>3 h → 20 min, memory leaks eliminated, lower cloud cost, the critical blocker cleared — and praise from the client.</dd></div>
+        </dl>
+        <div class="taglist"><span class="tag">Python</span><span class="tag">GCP</span><span class="tag">AI agents</span></div>
+      </article>
+
+      <article class="card case reveal">
+        <div class="case-top"><div><div class="area">API · Mocking</div><h3>Test suites that survive a downstream outage</h3></div><div class="metric"><b>UI+API</b><span>mocked layers</span></div></div>
+        <dl class="cao">
+          <div><dt>Challenge</dt><dd>A gateway and several interrelated services and UIs — when one downstream service was down, the whole suite went red.</dd></div>
+          <div><dt>Approach</dt><dd>Built in-house Playwright (UI) and API frameworks with <code>@ng-apimock</code> mocks. Every new service gets a feasibility check, an onboarding plan and work split across the team.</dd></div>
+          <div><dt>Outcome</dt><dd>Isolated, dependable mocked tests running on GCP through Cloud Build and GKE.</dd></div>
+        </dl>
+        <div class="taglist"><span class="tag">Playwright</span><span class="tag">@ng-apimock</span><span class="tag">Cloud Build</span><span class="tag">GKE</span></div>
+      </article>
+
+      <article class="card case reveal">
+        <div class="case-top"><div><div class="area">Greenfield · Client MVP</div><h3>Sole automation engineer, start to MVP</h3></div><div class="metric"><b>1</b><span>engineer, end-to-end</span></div></div>
+        <dl class="cao">
+          <div><dt>Challenge</dt><dd>A new client programme needed automation from day one, including a payroll-provider integration with complex inbound and outbound data files.</dd></div>
+          <div><dt>Approach</dt><dd>Built the Playwright + TypeScript framework from scratch; used Claude Code and Claude Opus to speed up the complex file-validation logic; set up Azure Pipelines CI/CD alone.</dd></div>
+          <div><dt>Outcome</dt><dd>Owned it through MVP and MVP2 — and produced the final demo video with voice-over when no media team was available.</dd></div>
+        </dl>
+        <div class="taglist"><span class="tag">Playwright</span><span class="tag">Claude Code</span><span class="tag">Azure Pipelines</span></div>
+      </article>
+
+      <article class="card case reveal">
+        <div class="case-top"><div><div class="area">Operations · L2 support</div><h3>Production support, built from nothing</h3></div><div class="metric"><b>100%</b><span>SLA</span></div></div>
+        <dl class="cao">
+          <div><dt>Challenge</dt><dd>Took over L2 support for three markets with no existing process.</dd></div>
+          <div><dt>Approach</dt><dd>Set up the workflows and wrote an L2 knowledge base of root causes and resolution steps so knowledge isn’t locked in one head.</dd></div>
+          <div><dt>Outcome</dt><dd>500+ issues handled at ~8 h average resolution; 100% SLA through Hypercare with zero leaked or escalated issues.</dd></div>
+        </dl>
+        <div class="taglist"><span class="tag">Incident mgmt</span><span class="tag">Knowledge base</span><span class="tag">SLA</span></div>
+      </article>
+
+      <article class="card case reveal">
+        <div class="case-top"><div><div class="area">Monitoring · Infra</div><h3>Catching failures before users do</h3></div><div class="metric"><b>4</b><span>monitors</span></div></div>
+        <dl class="cao">
+          <div><dt>Challenge</dt><dd>Billing jobs, partner file drops and batch collections failed silently until someone noticed downstream. Remote integration testing had also sat dormant in CI.</dd></div>
+          <div><dt>Approach</dt><dd>Slack-integrated failure monitors, a PowerShell Slack integration on a Windows server, real-time batch-status alerts and a monthly invoicing email check. Deployed Selenium Grid 4 as a Kubernetes service on GCP.</dd></div>
+          <div><dt>Outcome</dt><dd>Failures surface as they happen instead of downstream — and remote integration testing is running again.</dd></div>
+        </dl>
+        <div class="taglist"><span class="tag">Slack</span><span class="tag">PowerShell</span><span class="tag">Selenium Grid 4</span><span class="tag">Kubernetes</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="kicker">04 · projects</div>
+        <h2 class="title">Public work, in the order I built it.</h2>
+        <p class="intro">From security scans in Ruby to AI-driven browser automation — my open repositories trace how my toolkit has grown. Every card links to real code.</p>
+      </div>
+    </div>
+
+    <article class="featured reveal" aria-labelledby="client-title">
+      <div class="f-body">
+        <span class="badge">★ Client project · live</span>
+        <h3 id="client-title">Sri Prasanna Agasthiya Nadi</h3>
+        <p>A website I built and launched for a client’s Nadi astrology practice — taking it from nothing to a live, professionally hosted presence on its own domain.</p>
+        <ul>
+          <li>Designed and built the site for the client</li>
+          <li>Bought and configured the custom domain</li>
+          <li>Hosted on Cloudflare with HTTPS</li>
+        </ul>
+        <div class="hero-actions"><a class="btn primary" href="https://shriagasthiyanadi.com/" target="_blank" rel="noopener">Visit live site ↗</a></div>
+      </div>
+      <div class="browser" aria-hidden="true">
+        <div class="bar"><i></i><i></i><i></i><span class="url">shriagasthiyanadi.com</span></div>
+        <div class="stage">
+          <div class="stack"><div class="layer"><b>Domain</b>custom, purchased</div><div class="layer"><b>Edge</b>Cloudflare + HTTPS</div></div>
+          <div class="stack"><div class="layer"><b>Site</b>designed &amp; built for the client</div></div>
+        </div>
+      </div>
+    </article>
+
+    <div class="evolution reveal" aria-label="Toolkit evolution">
+      <span>ZAP</span><i>→</i><span>Selenium + Cucumber</span><i>→</i><span>Cypress</span><i>→</i><span>Selenium Grid 4</span><i>→</i><span>Playwright</span><i>→</i><span class="now">AI + MCP</span>
+    </div>
+
+    <div class="filters" role="group" aria-label="Filter projects">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">all</button>
+      <button class="chip" type="button" data-filter="security" aria-pressed="false">security</button>
+      <button class="chip" type="button" data-filter="selenium" aria-pressed="false">selenium</button>
+      <button class="chip" type="button" data-filter="cypress" aria-pressed="false">cypress</button>
+      <button class="chip" type="button" data-filter="playwright" aria-pressed="false">playwright</button>
+      <button class="chip" type="button" data-filter="ai" aria-pressed="false">ai / mcp</button>
+      <button class="chip" type="button" data-filter="devops" aria-pressed="false">ci/cd &amp; docker</button>
+    </div>
+
+    <div class="ptimeline" id="ptimeline">
+      <div class="proj reveal" data-tags="security">
+        <div class="yr">2019</div>
+        <article class="card">
+          <div class="proj-head"><h3>ZapAuto-Ruby</h3><a class="repo" href="https://github.com/prasanthmohan310595/ZapAuto-Ruby" target="_blank" rel="noopener">view repo ↗</a></div>
+          <p>Adds an automated OWASP ZAP security step to CI/CD, driven by Ruby, Capybara and Cucumber feature files.</p>
+          <div class="shows"><b>Shows</b>Security testing as a pipeline stage, not an afterthought.</div>
+          <div class="taglist"><span class="tag">Ruby</span><span class="tag">Capybara</span><span class="tag">Cucumber</span><span class="tag">OWASP ZAP</span></div>
+        </article>
+      </div>
+      <div class="proj reveal" data-tags="security selenium">
+        <div class="yr">2020</div>
+        <article class="card">
+          <div class="proj-head"><h3>ZapAutoJava</h3><a class="repo" href="https://github.com/prasanthmohan310595/ZapAutoJava" target="_blank" rel="noopener">view repo ↗</a></div>
+          <p>A public Java/Maven POC that proxies Selenium WebDriver through the ZAP client API to run active and passive DAST scans, starting ZAP in daemon (headless) mode at runtime.</p>
+          <div class="shows"><b>Shows</b>Combining functional UI automation with security scanning in one run.</div>
+          <div class="taglist"><span class="tag">Java</span><span class="tag">Maven</span><span class="tag">Selenium</span><span class="tag">ZAP API</span><span class="tag">DAST</span></div>
+        </article>
+      </div>
+      <div class="proj reveal" data-tags="cypress">
+        <div class="yr">2021</div>
+        <article class="card">
+          <div class="proj-head"><h3>PetClinicWithCypress</h3><a class="repo" href="https://github.com/prasanthmohan310595/PetClinicWithCypress" target="_blank" rel="noopener">view repo ↗</a></div>
+          <p>A Spring Boot PetClinic app set up as a realistic system under test for Cypress practice, with a JMeter plan and a Java 11 upgrade merged via PR.</p>
+          <div class="shows"><b>Shows</b>Testing against a real full-stack app, not toy pages.</div>
+          <div class="taglist"><span class="tag">Spring Boot</span><span class="tag">Cypress</span><span class="tag">JMeter</span><span class="tag">Docker Compose</span></div>
+        </article>
+      </div>
+      <div class="proj reveal" data-tags="cypress devops">
+        <div class="yr">2021</div>
+        <article class="card">
+          <div class="proj-head"><h3>CypressPOC</h3><a class="repo" href="https://github.com/prasanthmohan310595/CypressPOC" target="_blank" rel="noopener">view repo ↗</a></div>
+          <p>A complete Cypress project using page objects, fixtures and plugins, packaged with its own Dockerfile that pins the Chrome version for reproducible CI runs.</p>
+          <div class="shows"><b>Shows</b>Containerised, repeatable browser tests.</div>
+          <div class="taglist"><span class="tag">Cypress</span><span class="tag">JavaScript</span><span class="tag">Page Objects</span><span class="tag">Docker</span></div>
+        </article>
+      </div>
+      <div class="proj reveal" data-tags="selenium devops">
+        <div class="yr">2021</div>
+        <article class="card">
+          <div class="proj-head"><h3>MyBDDProject</h3><a class="repo" href="https://github.com/prasanthmohan310595/MyBDDProject" target="_blank" rel="noopener">view repo ↗</a></div>
+          <p>Selenium + Cucumber-JVM BDD framework in Java, upgraded to Cucumber 5 (step hooks, new runner, DataTables) and wired to three CI systems: Jenkins, Azure Pipelines and GitHub Actions.</p>
+          <div class="shows"><b>Shows</b>The same suite portable across CI platforms.</div>
+          <div class="taglist"><span class="tag">Java</span><span class="tag">Selenium</span><span class="tag">Cucumber</span><span class="tag">Jenkins</span><span class="tag">Azure Pipelines</span><span class="tag">GitHub Actions</span></div>
+        </article>
+      </div>
+      <div class="proj reveal" data-tags="selenium devops">
+        <div class="yr">2021</div>
+        <article class="card">
+          <div class="proj-head"><h3>MyLocalDynamicGrid</h3><a class="repo" href="https://github.com/prasanthmohan310595/MyLocalDynamicGrid" target="_blank" rel="noopener">view repo ↗</a></div>
+          <p>A Selenium Grid 4 dynamic grid with Docker Compose: a hub plus a <code>node-docker</code> that spins up a fresh browser container per session.</p>
+          <div class="shows"><b>Shows</b>The groundwork for later Grid deployments on AKS and GKE.</div>
+          <div class="taglist"><span class="tag">Selenium Grid 4</span><span class="tag">Docker Compose</span><span class="tag">TOML</span></div>
+        </article>
+      </div>
+      <div class="proj reveal" data-tags="playwright">
+        <div class="yr">2022</div>
+        <article class="card">
+          <div class="proj-head"><h3>MyPlayWrightProject</h3><a class="repo" href="https://github.com/prasanthmohan310595/MyPlayWrightProject" target="_blank" rel="noopener">view repo ↗</a></div>
+          <p>My first Playwright + TypeScript experiments — the starting point for the enterprise Playwright frameworks I’ve built from scratch since.</p>
+          <div class="shows"><b>Shows</b>The switch to Playwright, and how far it went.</div>
+          <div class="taglist"><span class="tag">Playwright</span><span class="tag">TypeScript</span></div>
+        </article>
+      </div>
+      <div class="proj reveal" data-tags="ai devops">
+        <div class="yr">2026</div>
+        <article class="card">
+          <div class="proj-head"><h3>vibium</h3><a class="repo" href="https://github.com/prasanthmohan310595/vibium" target="_blank" rel="noopener">view repo ↗</a></div>
+          <p>Browser automation with Vibium in three modes: an MCP server so Claude Desktop can drive a browser in natural language, Node.js scripts, and an interactive REPL that generates scripts from your session history. Backed by a Jest suite and GitHub Actions that run only changed tests on PRs across Node 18 and 20.</p>
+          <div class="shows"><b>Shows</b>AI-native automation with real CI discipline.</div>
+          <div class="taglist"><span class="tag">MCP</span><span class="tag">Claude</span><span class="tag">Node.js</span><span class="tag">Jest</span><span class="tag">GitHub Actions</span></div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAREER -->
+<section id="career">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="kicker">05 · career</div>
+        <h2 class="title">Ten years, five teams, one thread: quality.</h2>
+      </div>
+      <a class="btn" href="PM_CV.pdf" download>Full resume ↓</a>
+    </div>
+    <div class="exp-grid">
+      <div class="timeline">
+        <article class="role reveal"><div class="role-head"><div><h3>Lead SDET</h3><div class="company">ValueLabs · Hyderabad</div></div><div class="date">Oct 2022 – now</div></div><ul><li>Lead Salesforce CPQ automation; built the Playwright framework from scratch.</li><li>Build RAG agents, MCP integrations and a reusable agent library for the QA team.</li><li>Part-time SDE and L2 support owner: MEAN services, GCP infrastructure, alerting.</li></ul><span class="award">★ AiDE certified — among the first on the project</span></article>
+        <article class="role reveal"><div class="role-head"><div><h3>Quality Engineer 3</h3><div class="company">Walmart Global Tech India · Bangalore</div></div><div class="date">May 2022 – Sep 2022</div></div><ul><li>Endgame E2E suite for the inbound side of Fulfilment Centres — Serenity BDD, Cucumber, Jenkins + Looper.</li><li>Ran the daily E2E pipeline and automated new flows as they entered the sprint.</li></ul></article>
+        <article class="role reveal"><div class="role-head"><div><h3>Software Engineer in QA</h3><div class="company">MatrixCare · Chennai</div></div><div class="date">Sep 2019 – May 2022</div></div><ul><li>Automation SPOC for the India team on a senior-living care product.</li><li>Built a Java/Selenium/TestNG Cucumber framework; added REST Assured with Jackson and Lombok.</li><li>Stood up a Zalenium grid on Azure Kubernetes Service with Helm and Docker, plus Jenkins jobs.</li></ul><span class="award">★ Spot Award × 2</span></article>
+        <article class="role reveal"><div class="role-head"><div><h3>Test Engineer</h3><div class="company">BNP Paribas ISPL · Chennai</div></div><div class="date">Feb 2019 – Sep 2019</div></div><ul><li>Automation SPOC for an eight-person team on an internal ticketing system.</li><li>Input-driven TestNG XMLSuites so testers could choose runs without touching code.</li></ul></article>
+        <article class="role reveal"><div class="role-head"><div><h3>Programmer Analyst in Test</h3><div class="company">Cognizant Technology Solutions · Chennai</div></div><div class="date">Jun 2016 – Feb 2019</div></div><ul><li>First automation role: regression and in-sprint automation for an insurance underwriting app.</li></ul><span class="award">★ Award of Excellence 2018</span><span class="award">★ Pillar of the Month, Nov 2018</span></article>
+      </div>
+      <aside class="skills reveal" aria-label="Skills">
+        <div class="skill"><h4>AI &amp; AGENTS</h4><p>RAG · LangChain · Pinecone · Embeddings · MCP servers · Tool-calling · Prompt &amp; context engineering · LLM evaluation · Claude Code · GitHub Copilot · Gemini</p></div>
+        <div class="skill"><h4>TEST AUTOMATION</h4><p>Playwright · Selenium · Cypress · Serenity BDD · Cucumber · TestNG · JUnit · REST Assured · @ng-apimock · Xray · JMeter · OWASP ZAP · Healenium</p></div>
+        <div class="skill"><h4>LANGUAGES</h4><p>TypeScript · JavaScript · Java · Python · SQL · PowerShell · Shell</p></div>
+        <div class="skill"><h4>CLOUD &amp; DEVOPS</h4><p>GCP (GKE, Pub/Sub, Cloud Storage, Cloud Build) · Azure AKS · Kubernetes · Docker · Helm · Azure Pipelines · Jenkins · GitLab CI · TeamCity</p></div>
+        <div class="skill"><h4>EDUCATION</h4><p>B.E. Electrical Engineering — MEPCO Schlenk Engineering College, 2016 · VSkills Certified Selenium Automation Professional</p></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="section-head reveal">
+      <div>
+        <div class="kicker">06 · work with me</div>
+        <h2 class="title">What I can build for you.</h2>
+        <p class="intro">Hiring for a team, or need something delivered? Here’s where I add the most value — each backed by work above.</p>
+      </div>
+    </div>
+    <div class="services">
+      <article class="card service reveal"><h3>Test automation from zero</h3><p>A maintainable framework your team can own.</p><ul><li>Playwright + TypeScript</li><li>API-first setup &amp; mocks</li><li>CI/CD wiring</li></ul><div class="proof">proof → CPQ &amp; greenfield MVP</div></article>
+      <article class="card service reveal"><h3>AI agents for QA teams</h3><p>Agents grounded in your data, safe by design.</p><ul><li>RAG over your environments</li><li>MCP / tool-calling integrations</li><li>Claude, Copilot &amp; Gemini</li></ul><div class="proof">proof → agent library</div></article>
+      <article class="card service reveal"><h3>Reliability &amp; monitoring</h3><p>Know about failures before your users do.</p><ul><li>Slack / email alerting</li><li>Flaky-test &amp; pipeline fixes</li><li>Security scans with ZAP</li></ul><div class="proof">proof → 4 monitors, 0 leaks</div></article>
+      <article class="card service reveal"><h3>Websites for small businesses</h3><p>A fast, professional site on your own domain.</p><ul><li>Design &amp; build</li><li>Domain setup</li><li>Cloudflare hosting &amp; HTTPS</li></ul><div class="proof">proof → client site, live</div></article>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="wrap">
+    <div class="contact reveal">
+      <div>
+        <div class="kicker">07 · contact</div>
+        <h2>Let’s talk about your next release.</h2>
+        <p>Roles, freelance projects or a conversation about quality engineering and applied AI — drop me a line.</p>
+      </div>
+      <div class="hero-actions">
+        <a class="btn primary" href="mailto:prasanthmohan310595@gmail.com">Email me ↗</a>
+        <a class="btn" href="https://www.linkedin.com/in/prasanth-mohan-080556115/" target="_blank" rel="noopener">LinkedIn ↗</a>
+        <a class="btn" href="https://github.com/prasanthmohan310595" target="_blank" rel="noopener">GitHub ↗</a>
+        <a class="btn" href="PM_CV.pdf" download>Resume ↓</a>
+      </div>
+    </div>
+  </div>
+</section>
 </main>
-<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Prasanth Mohan</span><span>Designed for clarity. Built for the web.</span></div></footer>
-<script>const menu=document.getElementById('menu');const nav=document.getElementById('navlinks');menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));document.getElementById('year').textContent=new Date().getFullYear();</script>
+
+<footer>
+  <div class="wrap footer-inner">
+    <span>© <span id="year">2026</span> Prasanth Mohan</span>
+    <span class="mono">hand-built · no frameworks · <a href="https://github.com/prasanthmohan310595/prasanthmohan310595.github.io" target="_blank" rel="noopener">view source ↗</a></span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
 </body>
 </html>

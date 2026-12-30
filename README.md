@@ -1,6 +1,13 @@
 # Prasanth Mohan — Portfolio
 
-A responsive, single-page portfolio built with plain HTML, CSS and JavaScript. No build step or paid service is required.
+A responsive single-page portfolio built with plain HTML, CSS and JavaScript. No build step, frameworks or external dependencies.
+
+## Structure
+
+- `index.html` — all page content (hero, impact, AI agents, case studies, projects, career, services, contact).
+- `assets/css/styles.css` — styles, including responsive and reduced-motion rules.
+- `assets/js/main.js` — terminal animation, stat counters, AI-agent walkthrough tabs, project filters and nav highlighting.
+- `profile.webp`, `PM_CV.pdf` — profile photo and downloadable resume.
 
 ## Publish with GitHub Pages
 
@@ -11,12 +18,16 @@ A responsive, single-page portfolio built with plain HTML, CSS and JavaScript. N
 
 ## Customize
 
-- Update the content in `index.html` as your experience changes.
-- The profile image uses your GitHub avatar URL.
-- The portfolio links to your LinkedIn profile and GitHub account.
-- No private phone number is displayed on this public site.
-- Project cards describe selected professional contributions; no private company code or confidential project URLs are exposed.
+- **Projects:** add a `.proj` block inside `#ptimeline` in chronological order. Its `data-tags` (space-separated: `security`, `selenium`, `cypress`, `playwright`, `ai`, `devops`) drive the filter chips.
+- **Impact stats:** the number in `data-count` is animated on scroll.
+- **AI agent walkthroughs:** each tab in `#ai` maps to a `role="tabpanel"`; the `.node` steps animate in order.
+- **Terminal:** edit the `script` array in `assets/js/main.js`.
+
+## Confidentiality
+
+- Employer work is described by architecture and outcomes only; internal client, service and system names are generalised.
+- No private company code or confidential URLs are exposed, and no phone number is displayed on the page.
 
 ## Local preview
 
-Open `index.html` directly in a browser.
+Open `index.html` directly in a browser, or run `python -m http.server` in the repository root and visit http://localhost:8000.
