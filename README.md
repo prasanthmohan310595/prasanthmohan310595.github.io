@@ -6,7 +6,7 @@ A responsive single-page portfolio built with plain HTML, CSS and JavaScript. No
 
 - `index.html` — all page content (hero, impact, AI agents, case studies, projects, career, services, contact).
 - `assets/css/styles.css` — styles, including responsive and reduced-motion rules.
-- `assets/js/main.js` — terminal animation, stat counters, AI-agent walkthrough tabs, project filters and nav highlighting.
+- `assets/js/main.js` — terminal animation, stat counters, AI-agent walkthrough tabs and nav highlighting.
 - `profile.webp`, `PM_CV.pdf` — profile photo and downloadable resume.
 
 ## Publish with GitHub Pages
@@ -18,7 +18,8 @@ A responsive single-page portfolio built with plain HTML, CSS and JavaScript. No
 
 ## Customize
 
-- **Projects:** add a `.proj` block inside `#ptimeline` in chronological order. Its `data-tags` (space-separated: `security`, `selenium`, `cypress`, `playwright`, `ai`, `devops`) drive the filter chips.
+- **Projects:** AI and Playwright work goes in the `.spots` cards; older repos go in the collapsible `.foundations` list.
+- **AI agents:** mark each tab and panel as `own` (built from scratch) or `team` (team library I use and support) so ownership stays clear.
 - **Impact stats:** the number in `data-count` is animated on scroll.
 - **AI agent walkthroughs:** each tab in `#ai` maps to a `role="tabpanel"`; the `.node` steps animate in order.
 - **Terminal:** edit the `script` array in `assets/js/main.js`.

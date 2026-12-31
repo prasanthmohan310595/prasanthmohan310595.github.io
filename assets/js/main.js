@@ -158,16 +158,4 @@
     if (entries[0].isIntersecting) { animateFlow($('.panel:not([hidden])', lab)); labObs.disconnect(); }
   }, { threshold: 0.3 });
   labObs.observe(lab);
-
-  /* Project filters */
-  const chips = $$('.chip');
-  const projects = $$('.proj');
-  chips.forEach(chip => chip.addEventListener('click', () => {
-    const f = chip.dataset.filter;
-    chips.forEach(c => c.setAttribute('aria-pressed', String(c === chip)));
-    projects.forEach(p => {
-      p.hidden = f !== 'all' && !p.dataset.tags.split(' ').includes(f);
-      if (!p.hidden) p.classList.add('in');
-    });
-  }));
 })();
